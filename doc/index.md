@@ -103,7 +103,7 @@
       <tr>
         <td>13</td>
         <td>2026-11-30</td>
-        <td>free5GC IT System</td>
+        <td>Final Project Examples</td>
         <td><strong>FPJP DDL</strong></td>
       </tr>
       <tr>
